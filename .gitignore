@@ -5,31 +5,49 @@ Thumbs.db
 # Editors
 .idea/
 .vscode/
+.vs/
+.history/
 *.swp
 *.swo
+*.suo
+*.user
+*.userossc
+*.rsuser
 
 # Logs
 *.log
 logs/
+*.pid
 
 # Env files
 .env
 .env.*
+*.local
 
 # Dependencies
 node_modules/
+.npm/
+.pnpm-store/
+.yarn/
 
 # Python
 __pycache__/
 *.pyc
 .venv/
 venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
 
 # Build outputs
 dist/
 build/
 out/
 coverage/
+.cache/
+tmp/
+temp/
 
 # Misc
 *.tmp
